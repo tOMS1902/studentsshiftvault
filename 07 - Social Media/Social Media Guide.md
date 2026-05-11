@@ -93,4 +93,10 @@ StudentShifts.ie maintains a presence on:
 
 ---
 
-*See also: [[05 - Templates/Social Media Caption Templates|Caption Templates]] · [[04 - Voice & Tone/Voice & Tone Guide|Voice & Tone]]*
+## AI Post Generation
+
+For drafting posts with Claude (or any AI), see [[Posts/POST_GENERATION_BRIEF|Post Generation Brief]]. Drafts live in `Posts/Drafts/`, approved posts in `Posts/Approved/`, and the archive in `Posts/Posted/`.
+
+---
+
+*See also: [[05 - Templates/Social Media Caption Templates|Caption Templates]] · [[04 - Voice & Tone/Voice & Tone Guide|Voice & Tone]] · [[Posts/POST_GENERATION_BRIEF|Post Generation Brief]]*
